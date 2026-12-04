@@ -20,7 +20,7 @@ npm run build
 npm run preview
 ```
 
-The static site is written to `dist/` and can be deployed to Vercel, Netlify, GitHub Pages, or another static host.
+The static site is written to `dist/`. Pushes to `main` build and deploy it to https://yashkulshreshtha14.github.io/portfolio/ with GitHub Actions. In the repository's **Settings → Pages**, set the build source to **GitHub Actions**. The production build uses `/portfolio/` as its base path; local development stays at `/`.
 
 ## Update portfolio content
 
