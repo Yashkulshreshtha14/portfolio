@@ -22,10 +22,10 @@ export const profile = {
     linkedin: 'https://linkedin.com/in/yashkulshreshtha14',
     github: 'https://github.com/Yashkulshreshtha14',
   },
-  resumePdf: '/assets/Yash_Kulshreshtha_Premium_IT_Resume.pdf',
+  resumePdf: 'assets/Yash_Kulshreshtha_Premium_IT_Resume.pdf',
   portrait: {
-    src: '/assets/portrait-720.webp',
-    srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
+    src: 'assets/portrait-720.webp',
+    srcSet: 'assets/portrait-420.webp 420w, assets/portrait-720.webp 720w, assets/portrait-1100.webp 1100w',
     alt: 'Portrait of Yash Kulshreshtha',
   },
   interests: ['Web Development', 'E-commerce Systems', 'Artificial Intelligence', 'Data Science', 'Cloud Technologies'],
