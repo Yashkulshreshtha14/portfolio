@@ -2,7 +2,9 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  // GitHub Pages serves this project from /portfolio/. Keep local dev at /.
+  base: command === 'build' ? '/portfolio/' : '/',
   plugins: [react(), tailwindcss()],
   build: {
     target: 'es2020',
@@ -12,4 +14,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));
